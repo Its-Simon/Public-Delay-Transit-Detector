@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Result</title>
+    <style>
+      body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; }
+      .card { border: 1px solid #ddd; border-radius: 12px; padding: 18px; }
+      .big { font-size: 28px; font-weight: 800; margin: 8px 0; }
+      .error { color: #b00020; font-weight: 700; }
+      a { display: inline-block; margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>prediction result</h1>
+
+    <div class="card">
+      {% if error %}
+        <div class="error">{{ error }}</div>
+      {% else %}
+        <div>route: <b>{{ line }}</b> | bound: <b>{{ bound }}</b></div>
+        <div>date/time: <b>{{ date }}</b> <b>{{ time }}</b></div>
+        <div>inferred min gap: <b>{{ inferred_gap }}</b> minutes</div>
+
+        <div class="big">predicted delay: {{ prediction }} minutes</div>
+      {% endif %}
+
+      <a href="/">go back</a>
+    </div>
+  </body>
+</html>

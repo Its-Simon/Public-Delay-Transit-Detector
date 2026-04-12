@@ -17,3 +17,5 @@ Thumbs.db
 
 # Large or sensitive data (optional)
 *.csv
+
+*.delay_predictor_model.pkl

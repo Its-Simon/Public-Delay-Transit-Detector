@@ -15,7 +15,6 @@ Thumbs.db
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Large or sensitive data (optional)
+# Large or sensitive data
 *.csv
-
-*.delay_predictor_model.pkl
+delay_predictor_model.pkl

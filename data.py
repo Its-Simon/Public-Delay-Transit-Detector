@@ -40,7 +40,7 @@ df['Hour'] = df['DateTime'].dt.hour
 df['DayOfWeek'] = df['DateTime'].dt.dayofweek
 df['Month'] = df['DateTime'].dt.month
 
-# Create target column
+# Create target column for delay classification
 if 'MinDelay' in df.columns:
     df['is_delayed'] = (df['MinDelay'] > 5).astype(int)
 else:
